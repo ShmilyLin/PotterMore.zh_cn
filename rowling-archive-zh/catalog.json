@@ -1,0 +1,1100 @@
+[
+  {
+    "slug": "the-great-lake",
+    "en": "The Great Lake",
+    "date": "Aug 10th 2015",
+    "cover": "the-great-lake.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "mr-ollivander",
+    "en": "Mr Ollivander",
+    "date": "Aug 10th 2015",
+    "cover": "mr-ollivander.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "scottish-rugby",
+    "en": "Scottish Rugby",
+    "date": "Aug 10th 2015",
+    "cover": "scottish-rugby.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 16,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "owls",
+    "en": "Owls",
+    "date": "Aug 10th 2015",
+    "cover": "owls.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 13,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "order-of-merlin",
+    "en": "Order of Merlin",
+    "date": "Aug 10th 2015",
+    "cover": "order-of-merlin.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "quidditch-world-cup-final-live-report",
+    "en": "Quidditch World Cup 2014: Final live report",
+    "date": "Jan 26th 2018",
+    "cover": "quidditch-world-cup-final-live-report.webp",
+    "credit": "Harry Potter and the Goblet of Fire",
+    "blocks": 149,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "quidditch-world-cup-2014-daily-prophet-reports",
+    "en": "Quidditch World Cup 2014: Daily Prophet reports",
+    "date": "Jan 26th 2018",
+    "cover": "quidditch-world-cup-2014-daily-prophet-reports.webp",
+    "credit": "",
+    "blocks": 244,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "macusa",
+    "en": "The Magical Congress of the United States of America (MACUSA)",
+    "date": "Oct 6th 2016",
+    "cover": "macusa.webp",
+    "credit": "",
+    "blocks": 26,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "patronus-charm",
+    "en": "Patronus Charm",
+    "date": "Sep 22nd 2016",
+    "cover": "patronus-charm.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 13,
+    "noIntro": false,
+    "illustrations": {
+      "12": "drawing-8-10.gif"
+    },
+    "related": []
+  },
+  {
+    "slug": "ilvermorny",
+    "en": "Ilvermorny School of Witchcraft and Wizardry",
+    "date": "Jun 28th 2016",
+    "cover": "ilvermorny.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 89,
+    "noIntro": false,
+    "illustrations": {
+      "88": "drawing-9-86.gif"
+    },
+    "related": []
+  },
+  {
+    "slug": "1920s-wizarding-america-en",
+    "en": "1920s Wizarding America",
+    "date": "Mar 11th 2016",
+    "cover": "1920s-wizarding-america-en.webp",
+    "credit": "",
+    "blocks": 12,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "rappaports-law-en",
+    "en": "Rappaport’s Law",
+    "date": "Mar 10th 2016",
+    "cover": "rappaports-law-en.webp",
+    "credit": "",
+    "blocks": 11,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "seventeenth-century-and-beyond-en",
+    "en": "Seventeenth Century and Beyond",
+    "date": "Mar 9th 2016",
+    "cover": "seventeenth-century-and-beyond-en.webp",
+    "credit": "",
+    "blocks": 11,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "fourteenth-century-to-seventeenth-century-en",
+    "en": "Fourteenth Century – Seventeenth Century",
+    "date": "Mar 8th 2016",
+    "cover": "fourteenth-century-to-seventeenth-century-en.webp",
+    "credit": "",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "uagadou",
+    "en": "Uagadou",
+    "date": "Jan 30th 2016",
+    "cover": "uagadou.webp",
+    "credit": "",
+    "blocks": 6,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "mahoutokoro",
+    "en": "Mahoutokoro",
+    "date": "Jan 30th 2016",
+    "cover": "mahoutokoro.webp",
+    "credit": "",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "castelobruxo",
+    "en": "Castelobruxo",
+    "date": "Jan 30th 2016",
+    "cover": "castelobruxo.webp",
+    "credit": "",
+    "blocks": 6,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "wizarding-schools",
+    "en": "Wizarding Schools",
+    "date": "Jan 29th 2016",
+    "cover": "wizarding-schools.webp",
+    "credit": "Neal Murren",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {
+      "4": "drawing-17-2.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "the-potter-family",
+    "en": "The Potter Family",
+    "date": "Sep 21st 2015",
+    "cover": "the-potter-family.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 10,
+    "noIntro": false,
+    "illustrations": {
+      "9": "drawing-18-7.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "number-four-privet-drive",
+    "en": "Number Four, Privet Drive",
+    "date": "Aug 10th 2015",
+    "cover": "number-four-privet-drive.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {
+      "5": "drawing-19-3.webp"
+    },
+    "related": [
+      41,
+      29,
+      84,
+      74
+    ]
+  },
+  {
+    "slug": "alchemy",
+    "en": "Alchemy",
+    "date": "Aug 10th 2015",
+    "cover": "alchemy.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "naming-seers",
+    "en": "Naming Seers",
+    "date": "Aug 10th 2015",
+    "cover": "naming-seers.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "vampires",
+    "en": "Vampires",
+    "date": "Aug 10th 2015",
+    "cover": "vampires.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": true,
+    "illustrations": {
+      "5": "drawing-22-3.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "thestrals",
+    "en": "Thestrals",
+    "date": "Aug 10th 2015",
+    "cover": "thestrals.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "sir-cadogan",
+    "en": "Sir Cadogan",
+    "date": "Aug 10th 2015",
+    "cover": "sir-cadogan.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "firebolt",
+    "en": "Firebolt",
+    "date": "Aug 10th 2015",
+    "cover": "firebolt.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-knight-bus",
+    "en": "The Knight Bus",
+    "date": "Aug 10th 2015",
+    "cover": "the-knight-bus.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "polyjuice-potion",
+    "en": "Polyjuice Potion",
+    "date": "Aug 10th 2015",
+    "cover": "polyjuice-potion.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "gilderoy-lockhart",
+    "en": "Gilderoy Lockhart",
+    "date": "Aug 10th 2015",
+    "cover": "gilderoy-lockhart.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 32,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "extension-charms",
+    "en": "Extension Charms",
+    "date": "Aug 10th 2015",
+    "cover": "extension-charms.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 3,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "technology",
+    "en": "Technology",
+    "date": "Aug 10th 2015",
+    "cover": "technology.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "professor-quirrell",
+    "en": "Professor Quirrell",
+    "date": "Aug 10th 2015",
+    "cover": "professor-quirrell.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-philosophers-stone",
+    "en": "The Philosopher’s Stone  ",
+    "date": "Aug 10th 2015",
+    "cover": "professor-quirrell.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "remus-lupin",
+    "en": "Remus Lupin",
+    "date": "Aug 10th 2015",
+    "cover": "remus-lupin.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 57,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "peeves",
+    "en": "Peeves",
+    "date": "Aug 10th 2015",
+    "cover": "peeves.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {
+      "4": "drawing-34-2.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "celestina-warbeck",
+    "en": "Celestina Warbeck",
+    "date": "Aug 10th 2015",
+    "cover": "celestina-warbeck.webp",
+    "credit": "",
+    "blocks": 10,
+    "noIntro": false,
+    "illustrations": {},
+    "related": [
+      1,
+      28,
+      77,
+      31
+    ]
+  },
+  {
+    "slug": "ghosts",
+    "en": "Ghosts",
+    "date": "Aug 10th 2015",
+    "cover": "ghosts.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "pensieve",
+    "en": "Pensieve",
+    "date": "Aug 10th 2015",
+    "cover": "pensieve.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "dolores-umbridge",
+    "en": "Dolores Umbridge",
+    "date": "Aug 10th 2015",
+    "cover": "dolores-umbridge.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 19,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "floo-powder",
+    "en": "Floo Powder",
+    "date": "Aug 10th 2015",
+    "cover": "floo-powder.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-malfoy-family",
+    "en": "The Malfoy family",
+    "date": "Aug 10th 2015",
+    "cover": "the-malfoy-family.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 9,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "kings-cross-station",
+    "en": "King’s Cross Station",
+    "date": "Aug 10th 2015",
+    "cover": "kings-cross-station.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {},
+    "related": [
+      81,
+      9,
+      63,
+      43
+    ]
+  },
+  {
+    "slug": "cokeworth",
+    "en": "Cokeworth",
+    "date": "Aug 10th 2015",
+    "cover": "cokeworth.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "hogwarts-portraits",
+    "en": "Hogwarts Portraits",
+    "date": "Aug 10th 2015",
+    "cover": "hogwarts-portraits.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "wand-lengths-and-flexibility",
+    "en": "Wand Lengths & Flexibility",
+    "date": "Aug 10th 2015",
+    "cover": "wand-lengths-and-flexibility.webp",
+    "credit": "© JKR/Pottermore Ltd.™ Warner Bros.",
+    "blocks": 3,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "toads",
+    "en": "Toads",
+    "date": "Aug 10th 2015",
+    "cover": "toads.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "professor-kettleburn",
+    "en": "Professor Kettleburn",
+    "date": "Aug 10th 2015",
+    "cover": "professor-kettleburn.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "familiars",
+    "en": "Familiars",
+    "date": "Aug 10th 2015",
+    "cover": "familiars.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "boggart",
+    "en": "Boggart",
+    "date": "Aug 10th 2015",
+    "cover": "boggart.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-quill-of-acceptance-and-the-book-of-admittance",
+    "en": "The Quill of Acceptance and The Book of Admittance",
+    "date": "Aug 10th 2015",
+    "cover": "the-quill-of-acceptance-and-the-book-of-admittance.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-mirror-of-erised",
+    "en": "The Mirror of Erised  ",
+    "date": "Aug 10th 2015",
+    "cover": "the-potter-family.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {
+      "4": "drawing-18-7.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "the-sword-of-gryffindor",
+    "en": "The Sword of Gryffindor",
+    "date": "Aug 10th 2015",
+    "cover": "the-sword-of-gryffindor.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 10,
+    "noIntro": false,
+    "illustrations": {},
+    "related": [
+      53,
+      8,
+      75,
+      27
+    ]
+  },
+  {
+    "slug": "hogwarts-ghosts",
+    "en": "Hogwarts Ghosts",
+    "date": "Aug 10th 2015",
+    "cover": "hogwarts-ghosts.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 11,
+    "noIntro": false,
+    "illustrations": {
+      "4": "drawing-52-2.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "the-sorting-hat",
+    "en": "The Sorting Hat",
+    "date": "Aug 10th 2015",
+    "cover": "the-sorting-hat.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {
+      "4": "drawing-53-2.webp",
+      "7": "drawing-9-86.gif"
+    },
+    "related": [
+      90,
+      0,
+      85,
+      37
+    ]
+  },
+  {
+    "slug": "cauldrons",
+    "en": "Cauldrons",
+    "date": "Aug 10th 2015",
+    "cover": "cauldrons.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-hogwarts-express",
+    "en": "The Hogwarts Express",
+    "date": "Aug 10th 2015",
+    "cover": "the-hogwarts-express.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "platform-nine-and-three-quarters",
+    "en": "Platform Nine and Three-Quarters",
+    "date": "Aug 10th 2015",
+    "cover": "platform-nine-and-three-quarters.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "marge-dursley",
+    "en": "Marge Dursley",
+    "date": "Aug 10th 2015",
+    "cover": "marge-dursley.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "chamber-of-secrets",
+    "en": "Chamber of Secrets",
+    "date": "Aug 10th 2015",
+    "cover": "chamber-of-secrets.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 9,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "wand-woods",
+    "en": "Wand Woods",
+    "date": "Aug 10th 2015",
+    "cover": "wand-woods.webp",
+    "credit": "",
+    "blocks": 80,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "hogwarts-school-subjects",
+    "en": "Hogwarts School Subjects",
+    "date": "Aug 10th 2015",
+    "cover": "hogwarts-school-subjects.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "nicolas-flamel",
+    "en": "Nicolas Flamel",
+    "date": "Aug 10th 2015",
+    "cover": "nicolas-flamel.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "werewolves",
+    "en": "Werewolves",
+    "date": "Aug 10th 2015",
+    "cover": "werewolves.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 11,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "gobstones",
+    "en": "Gobstones",
+    "date": "Aug 10th 2015",
+    "cover": "gobstones.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "pure-blood",
+    "en": "Pure-Blood",
+    "date": "Aug 10th 2015",
+    "cover": "pure-blood.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 15,
+    "noIntro": false,
+    "illustrations": {
+      "10": "drawing-64-8.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "azkaban",
+    "en": "Azkaban",
+    "date": "Aug 10th 2015",
+    "cover": "azkaban.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 15,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "inferi",
+    "en": "Inferi",
+    "date": "Aug 10th 2015",
+    "cover": "inferi.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-leaky-cauldron",
+    "en": "The Leaky Cauldron",
+    "date": "Aug 10th 2015",
+    "cover": "the-leaky-cauldron.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 9,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "measurements",
+    "en": "Measurements",
+    "date": "Aug 10th 2015",
+    "cover": "measurements.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-daily-prophet",
+    "en": "The Daily Prophet",
+    "date": "Aug 10th 2015",
+    "cover": "the-daily-prophet.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-floo-network",
+    "en": "The Floo Network",
+    "date": "Aug 10th 2015",
+    "cover": "the-floo-network.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 9,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "illness-and-disability",
+    "en": "Illness and Disability",
+    "date": "Aug 10th 2015",
+    "cover": "illness-and-disability.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 6,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "portkeys",
+    "en": "Portkeys",
+    "date": "Aug 10th 2015",
+    "cover": "portkeys.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-marauders-map",
+    "en": "The Marauder’s Map",
+    "date": "Aug 10th 2015",
+    "cover": "the-marauders-map.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 10,
+    "noIntro": false,
+    "illustrations": {},
+    "related": [
+      64,
+      76,
+      47,
+      42
+    ]
+  },
+  {
+    "slug": "vernon-and-petunia-dursley",
+    "en": "Vernon & Petunia Dursley",
+    "date": "Aug 10th 2015",
+    "cover": "vernon-and-petunia-dursley.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 18,
+    "noIntro": false,
+    "illustrations": {
+      "6": "drawing-74-4.webp",
+      "12": "drawing-19-3.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "wand-cores",
+    "en": "Wand Cores  ",
+    "date": "Aug 10th 2015",
+    "cover": "wand-cores.webp",
+    "credit": "",
+    "blocks": 12,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "dementors-and-chocolate",
+    "en": "Dementors and Chocolate",
+    "date": "Aug 10th 2015",
+    "cover": "dementors-and-chocolate.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 3,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "draco-malfoy",
+    "en": "Draco Malfoy",
+    "date": "Aug 10th 2015",
+    "cover": "draco-malfoy.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 33,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "sybill-trelawney",
+    "en": "Sybill Trelawney",
+    "date": "Aug 10th 2015",
+    "cover": "sybill-trelawney.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "durmstrang-institute",
+    "en": "Durmstrang Institute",
+    "date": "Aug 10th 2015",
+    "cover": "durmstrang-institute.webp",
+    "credit": "",
+    "blocks": 7,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "time-turner",
+    "en": "Time-Turner",
+    "date": "Aug 10th 2015",
+    "cover": "time-turner.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 12,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "hufflepuff-common-room",
+    "en": "Hufflepuff Common Room",
+    "date": "Aug 10th 2015",
+    "cover": "hufflepuff-common-room.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 10,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "history-of-the-quidditch-world-cup",
+    "en": "History of the Quidditch World Cup",
+    "date": "Aug 10th 2015",
+    "cover": "history-of-the-quidditch-world-cup.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 50,
+    "noIntro": false,
+    "illustrations": {
+      "7": "drawing-82-5.webp"
+    },
+    "related": []
+  },
+  {
+    "slug": "colours",
+    "en": "Colours",
+    "date": "Aug 10th 2015",
+    "cover": "colours.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 7,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "clothing",
+    "en": "Clothing",
+    "date": "Aug 10th 2015",
+    "cover": "clothing.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 12,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "ghost-plots",
+    "en": "Ghost Plots",
+    "date": "Aug 10th 2015",
+    "cover": "ghost-plots.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "beauxbatons-academy-of-magic",
+    "en": "Beauxbatons Academy of Magic",
+    "date": "Aug 10th 2015",
+    "cover": "beauxbatons-academy-of-magic.webp",
+    "credit": "",
+    "blocks": 6,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "potions",
+    "en": "Potions",
+    "date": "Aug 10th 2015",
+    "cover": "potions.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 8,
+    "noIntro": false,
+    "illustrations": {
+      "5": "drawing-22-3.webp"
+    },
+    "related": [
+      73,
+      53,
+      51
+    ]
+  },
+  {
+    "slug": "secret-keeper",
+    "en": "Secret Keeper",
+    "date": "Aug 10th 2015",
+    "cover": "secret-keeper.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "ministers-for-magic",
+    "en": "Ministers for Magic",
+    "date": "Aug 10th 2015",
+    "cover": "ministers-for-magic.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 40,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "professor-mcgonagall",
+    "en": "Professor McGonagall",
+    "date": "Aug 10th 2015",
+    "cover": "gobstones.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 38,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "hatstall",
+    "en": "Hatstall",
+    "date": "Aug 10th 2015",
+    "cover": "hatstall.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 4,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "florean-fortescue",
+    "en": "Florean Fortescue",
+    "date": "Aug 10th 2015",
+    "cover": "florean-fortescue.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 5,
+    "noIntro": false,
+    "illustrations": {},
+    "related": []
+  },
+  {
+    "slug": "the-original-forty",
+    "en": "The Original Forty",
+    "date": "Aug 10th 2015",
+    "cover": "the-original-forty.webp",
+    "credit": "© JKR/Pottermore Ltd. ™ Warner Bros.",
+    "blocks": 9,
+    "noIntro": true,
+    "illustrations": {},
+    "related": []
+  }
+]

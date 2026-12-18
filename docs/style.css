@@ -1,0 +1,181 @@
+:root {
+  --navy: #000019;
+  --page: #10141b;
+  --paper: #faf7f0;
+  --panel: #242633;
+  --violet: #595aff;
+  --serif: Georgia, "Songti SC", STSong, "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  --sans: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --top: 165px;
+}
+* {box-sizing: border-box}
+body {margin: 0; font: 17px/1.6 var(--sans); color: var(--page); background: var(--paper)}
+h1,h2,h3,p,figure {margin: 0}
+h1,h2,h3,.by {font-family: var(--serif); font-weight: 700; text-wrap: balance; line-height: 1.25}
+a {text-decoration: none; color: inherit}
+button,input {color: inherit; font: inherit; border: 0; background: transparent}
+button {cursor: pointer}
+button, a {touch-action: manipulation}
+img {display: block; max-width: 100%}
+[hidden] {display: none !important}
+:focus-visible {outline: 3px solid #908cff; outline-offset: 5px}
+:target {scroll-margin-top: var(--top)}
+.skip {position: fixed; left: 8px; top: -100px; padding: 12px; background: white; color: black; z-index: 12}
+.skip:focus {top: 8px}
+header {position: sticky; top: 0; z-index: 10; background: var(--navy); color: white}
+.head, nav {display: flex; align-items: center; margin: auto}
+.head {height: 100px; justify-content: center; position: relative; max-width: 1800px}
+.brand {width: 170px}
+nav {border-top: 1px solid #323241; height: 65px; justify-content: space-evenly; font-size: 15px; font-weight: 600; letter-spacing: .06em}
+nav a {display: flex; height: 100%; align-items: center; border-bottom: 2px solid transparent}
+nav a:is(:hover,[aria-current]) {color:#ead09b; border-bottom-color: currentColor}
+form {display: flex; position:absolute; right: 4%; width: 220px; align-items: center; height: 32px; border-radius: 25px; background: #1a1a29; font-size: 14px}
+input {width: 100%; padding: 0 39px 0 15px; height: 100%; border-radius: inherit; color-scheme: dark}
+input::placeholder {color: #b0aebd}
+.lens {display: grid; place-items: center; width: 40px; height: 40px; position: absolute; right: 0}
+#results {position: absolute; top: 44px; right: 0; width: min(360px,90vw); background: #202130; box-shadow: 0 12px 40px #0005; max-height: 65vh; overflow-y: auto}
+#results a,#results span {display: block; padding: 13px 17px; border-bottom: 1px solid #ffffff26}
+#results a:hover,#results a:focus {background: #41425c; outline-offset: -3px}
+#results span {color:#ddd}
+.menu {display: none}
+.hero,.banner {display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: var(--paper)}
+.hero {min-height: clamp(464px,37.43vw,630px); background: #182633 url(assets/stars.webp) center/cover; padding: 45px 24px 84px}
+.hero h1 {font-size: clamp(50px,4.2vw,72px); letter-spacing: .07em; line-height:1.19}
+.hero p {max-width: 18em; font-size: 23px; margin-top: 50px; letter-spacing:.03em; color: #fffc; text-wrap:balance}
+.wrap {width: min(86.12%,1240px); margin: 0 auto; text-align: center}
+.wrap h2 {font-size: 40px; margin-bottom: 46px; letter-spacing:.04em}
+.latest {padding-top: 44px}
+.spot {display: grid; grid-template-columns: 56.25% 43.75%; margin: 50px 0 84px}
+.lake {height: 100%; min-height: 490px; aspect-ratio: 1/.97; width: 100%}
+.lake img,.art img,.scene img {width:100%; height:100%; object-fit:cover}
+.panel {position: relative; margin: 7.5% 0 -7.5% -9.2%; padding: 19% 12% 13% 19.5%; text-align:left; background: var(--panel); color: white; z-index: 1}
+.panel>div>span:first-child {font-size:14px; font-weight:600; letter-spacing: .08em}
+.panel h3,.picks h3 {font-size: 32px; margin-top: 14px}
+.panel p {max-width: 17em; font-size: 20px; margin: 22px 0 16px; line-height: 1.7}
+.author {display: block; color:#6c6966; font-size: 15px; font-weight: 500; margin-top: 15px}
+.panel .author,.detail .author {color:#b0b0bd}
+.pill {display: block; text-align: center; min-width: 210px; width: fit-content; padding: 10px 24px; border: 1px solid; border-radius: 40px; font-size: 14px; line-height: 1.5; font-weight: 600; letter-spacing:.12em; margin: 42px auto; transition: background .2s, color .2s}
+.panel .pill {margin: 25px 0 0}
+.pill:hover {background: var(--panel); color:white}
+.panel .pill:hover,.detail .pill:hover {background:var(--paper); color:var(--navy)}
+.picks,.grid {display:grid; gap: 48px 50px; grid-template-columns:repeat(2,minmax(0,1fr))}
+.picks {padding-top: 42px}
+.art {aspect-ratio: 1; overflow:hidden; position:relative}
+.art img {transition: transform .45s}
+.art::after {position:absolute; inset:10px; border:1px solid #ffffff55; content:""}
+.card:hover .art img {transform:scale(1.045)}
+.card {scroll-margin-top: calc(var(--top) + 15px)}
+.card:hover h3 {text-decoration: underline; text-underline-offset: .2em}
+.card h3 {margin-top:16px}
+.picks .author {margin-top:21px}
+.divider {display: flex; align-items: center; margin: 28px auto 20px; opacity:.18; gap: 20px}
+.divider::before,.divider::after {display:block; flex:1; height:1px; background:currentColor; content:""}
+.divider i,.divider i::after,.divider i::before {display: block; border:1px solid; width:12px; height:12px; transform:rotate(45deg)}
+.divider i::before,.divider i::after {position:absolute; content:""; transform:none; top:4px; right:4px; box-sizing:border-box}
+.divider i::after {top:-6px; right:-6px}
+#library {padding: 6px 0 70px}
+#library h2 {margin-bottom: 52px; overflow-wrap: anywhere}
+#library.filtered {padding-top: 55px; min-height:60vh}
+#library.filtered h2 {margin: 0 0 16px}
+#summary {margin:0 0 40px}
+#summary a {text-decoration: underline; text-underline-offset:4px}
+.grid {padding: 0 10px; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap: 5.75%}
+.grid .art {aspect-ratio: 4/3}
+.grid .art::after {display:none}
+.grid h3 {font: 600 20px/1.5 var(--sans); margin-top: 10px}
+.grid .author {margin-top: 12px}
+#library .divider {margin-top: 58px}
+footer {background: var(--navy); text-align:center; color:#bdbdc7; padding:60px 20px; font:14px/1.8 var(--sans)}
+footer img {width:160px; margin:0 auto 30px}
+footer p+p {margin-top:15px}
+footer a {text-decoration:underline; color:#fff; text-underline-offset:4px}
+.detail {background:var(--page); color:var(--paper)}
+.banner {position:relative; min-height: clamp(510px,41vw,720px); padding: 64px 6% 50px; isolation:isolate}
+.scene,.scene::after {position:absolute; inset:0; z-index:-1}
+.scene::after {content:""; z-index:0; background:linear-gradient(180deg, #10141b24, #10141b73 44%, var(--page) 99%)}
+.banner h1 {font-size:clamp(46px,5.1vw,80px); max-width:14em; text-shadow: 0 2px 15px #0007}
+.by {font-size:32px; margin-top: 8px}
+.date {display:flex; align-items:center; justify-content:center; gap:10px; font-size:21px; margin-top: 26px}
+.date img {width:146px}
+.copy {width: min(810px,82%); margin:95px auto 82px; font-size: 20px; line-height: 1.78; letter-spacing: .01em; overflow-wrap:anywhere}
+.copy p,.copy blockquote {margin: 0 0 32px}
+.copy .intro {font-size: 24px; line-height:1.68; font-weight:500; display:flow-root}
+.intro::first-letter {float:left; font: bold 96px/1 var(--serif); color:var(--violet); margin:5px 10px 0 0}
+.copy h2 {font-size:40px; margin: 46px 0 34px}
+.copy h3 {font-size:27px; margin: 30px 0 20px}
+.copy h3+h3 {margin-top:-8px}
+.copy strong {font-weight:700}
+.copy p:has(>strong:only-child) {margin-bottom:8px}
+.copy blockquote {border-left:2px solid #918ede; padding:0 24px; color:#e6e2f6}
+.copy em {font-family: KaiTi, "Kaiti SC", var(--serif)}
+.copy p a {text-decoration: underline; text-underline-offset: 4px; color:#b8b7ff}
+.copy p a:hover {color:white}
+.copy figure {margin:45px auto}
+.copy figure img {margin:auto; max-height: 85vh}
+.copy figcaption {font-size: 16px; text-align:center; margin-top:16px; color:#d9d5ee}
+.schools {display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:center}
+.schools a {text-decoration: underline; text-underline-offset:4px}
+.copy .ink img {max-width: 70%}
+.copy .divider {margin-top:60px}
+.copy small {display:block; color:#bcbcc9; text-align:center; font-size:13px}
+aside {padding-bottom:70px}
+aside .grid {display:flex; justify-content:center; flex-wrap:wrap; gap:32px}
+aside .card {flex:1; min-width:160px; max-width:360px}
+@media (max-width: 1080px) {
+  .wrap {width:90%}
+  .panel {padding:12% 10%}
+  .panel p {font-size:18px}
+  .picks,.grid {gap:36px}
+  nav {font-size:14px}
+}
+@media (max-width: 800px) {
+  :root {--top:80px}
+  .head {height:80px; padding:0 12px; justify-content:flex-start}
+  .menu {display:grid; place-content:center; width:36px; height:40px; margin-right:10px}
+  .menu i {width:21px; height:1.5px; background:currentColor; box-shadow:0 -8px,0 8px}
+  .brand {width:118px}
+  nav {display:none; position:absolute; width:100%; height:auto; max-height:calc(100dvh - 80px); overflow:auto; background: var(--navy); padding:10px 24px}
+  nav.open {display:block}
+  nav a {height:48px}
+  form {right:16px; width: 39px; height:40px; background:transparent}
+  form input {visibility:hidden}
+  form.active {background:#222233; width:calc(100% - 76px); right:15px}
+  form.active input {visibility:visible}
+  .hero {min-height:420px; padding: 60px 28px 22px}
+  .hero h1 {font-size:36px}
+  .hero p {font-size:18px; max-width:16em; margin-top:27px}
+  .wrap {width:calc(100% - 60px)}
+  .wrap h2 {font-size:30px}
+  .spot {display:block; margin:40px -30px 50px}
+  .lake {display:block; min-height:0; width:calc(100% - 30px); aspect-ratio:1}
+  .panel {margin:-35px 0 0 30px; padding:44px 35px; width:auto}
+  .panel p {max-width: unset}
+  .picks {padding:0}
+  .panel h3,.picks h3 {font-size:26px}
+  .grid {padding:0; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px 20px}
+  .grid h3 {font-size:17px}
+  .banner {min-height:400px; padding:125px 30px 40px; justify-content:flex-start}
+  .scene {bottom:auto; height: max(42vw,160px)}
+  .banner h1 {font-size:39px; max-width:10em}
+  .by {font-size:23px}
+  .date {flex-direction:column; gap:3px; font-size:17px; margin-top:25px}
+  .date img {width:122px}
+  .copy {width:calc(100% - 60px); margin:82px auto; font-size:17px}
+  .copy .intro {font-size:20px}
+  .intro::first-letter {font-size:65px; margin-top:3px}
+  .copy h2 {font-size:30px; margin:36px 0 23px}
+  .copy h3 {font-size:23px}
+  .copy p,.copy blockquote {margin-bottom:22px}
+}
+@media(max-width:560px) {
+  .picks,.grid {grid-template-columns:1fr}
+  .grid h3 {font-size:19px}
+  .picks .author {margin-top:10px}
+  .hero h1 {font-size:34px}
+  .copy {margin-top:65px}
+  .banner h1 {font-size:36px}
+  aside .card {min-width:100%}
+}
+@media(prefers-reduced-motion:reduce) {
+  * {transition:none !important}
+}

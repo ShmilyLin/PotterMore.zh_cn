@@ -8,7 +8,7 @@ J.K.罗琳原创文集的非官方简体中文译本，收录 94 篇文章。
 
 - `docs/` 保存可直接发布的网站、文章和图片。
 - `rowling-archive-zh/` 保存译稿、来源清单、构建脚本和校验工具。
-- `LICENSE` 保留仓库原有许可证。原文、角色、插图及标识的权利说明见[项目说明](rowling-archive-zh/README.md)。
+- 项目代码采用 [MIT License](LICENSE)。原文、角色、插图及标识的权利说明见[项目说明](rowling-archive-zh/README.md)。
 
 ## GitHub Pages
 
